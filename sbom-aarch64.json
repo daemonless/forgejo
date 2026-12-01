@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T10:30:16Z",
+  "generated": "2026-12-01T18:11:33Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
       "app_version": "15.0.12",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:20:46Z",
+      "generated": "2026-12-01T18:02:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1707,7 +1707,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -1796,7 +1796,7 @@
     "15-latest-aarch64": {
       "app_version": "15.0.12",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:20:50Z",
+      "generated": "2026-12-01T18:02:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3503,7 +3503,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -3592,7 +3592,7 @@
     "15-pkg-latest-aarch64": {
       "app_version": "15.0.12",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:20:54Z",
+      "generated": "2026-12-01T18:02:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5400,7 +5400,7 @@
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:20:58Z",
+      "generated": "2026-12-01T18:02:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7152,7 +7152,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -7241,7 +7241,7 @@
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:21:03Z",
+      "generated": "2026-12-01T18:02:24Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -8998,7 +8998,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -9087,7 +9087,7 @@
     "16-pkg-aarch64": {
       "app_version": "16.0.7_2",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:21:07Z",
+      "generated": "2026-12-01T18:02:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -10940,7 +10940,7 @@
     "16-pkg-latest-aarch64": {
       "app_version": "16.0.7_2",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:21:11Z",
+      "generated": "2026-12-01T18:02:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12798,7 +12798,7 @@
     "17-aarch64": {
       "app_version": "17.0.2",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:21:16Z",
+      "generated": "2026-12-01T18:02:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14560,7 +14560,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -14649,7 +14649,7 @@
     "17-latest-aarch64": {
       "app_version": "17.0.2",
       "arch": "aarch64",
-      "generated": "2026-12-01T10:21:20Z",
+      "generated": "2026-12-01T18:02:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -16416,7 +16416,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
