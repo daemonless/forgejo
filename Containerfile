@@ -16,7 +16,7 @@ ARG GOPROXY=""
 ENV GOPROXY=${GOPROXY:-https://proxy.golang.org,direct}
 
 # Install build tools
-RUN pkg update && pkg install -y FreeBSD-set-devel go126 gmake npm-node24 git && \
+RUN pkg update && pkg install -y FreeBSD-set-devel go127 gmake npm-node24 git && \
     pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 ARG UPSTREAM_URL
@@ -32,7 +32,7 @@ RUN fetch -qo /tmp/forgejo.tar.gz "$(cat /tarball_url)" && \
     mkdir /src && \
     tar -C /src -xzf /tmp/forgejo.tar.gz --strip-components 1
 
-RUN ln -sf /usr/local/bin/go126 /usr/local/bin/go
+RUN ln -sf /usr/local/bin/go127 /usr/local/bin/go
 
 WORKDIR /src
 
