@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T09:12:44Z",
+  "generated": "2026-12-01T16:52:28Z",
   "image": "forgejo",
   "tags": {
     "15-amd64": {
       "app_version": "15.0.12",
       "arch": "amd64",
-      "generated": "2026-11-25T13:48:53Z",
+      "generated": "2026-12-01T16:48:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -281,6 +281,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -490,6 +497,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -1693,7 +1707,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -1768,7 +1782,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 72,
         "go": 237,
         "java": 0,
         "node": 0,
@@ -1776,13 +1790,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 318
+        "total": 320
       }
     },
     "15-latest-amd64": {
       "app_version": "15.0.12",
       "arch": "amd64",
-      "generated": "2026-11-25T13:59:17Z",
+      "generated": "2026-12-01T16:49:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2036,35 +2050,42 @@
               "GPLv3+"
             ],
             "name": "bash",
-            "version": "5.3.20"
+            "version": "5.3.20_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1_1,1"
+            "version": "1.2.1_2,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -2072,21 +2093,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1"
+            "version": "2.56.1_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_1"
+            "version": "3.8.1_2"
           },
           {
             "licenses": [
@@ -2107,7 +2128,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -2122,14 +2143,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1,1"
+            "version": "1.11.1_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0"
+            "version": "1.71.0_1"
           },
           {
             "licenses": [
@@ -2143,7 +2164,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -2152,7 +2173,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -2251,36 +2272,43 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
-              "ART10",
-              "GPLv1+"
+              "Artistic-dist",
+              "GPL-1.0-only"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -2288,7 +2316,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [
@@ -3475,7 +3503,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -3550,7 +3578,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 72,
         "go": 238,
         "java": 0,
         "node": 0,
@@ -3558,13 +3586,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 319
+        "total": 321
       }
     },
     "15-pkg-latest-amd64": {
       "app_version": "15.0.12_1",
       "arch": "amd64",
-      "generated": "2026-12-01T09:09:18Z",
+      "generated": "2026-12-01T16:40:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5372,7 +5400,7 @@
     "16-amd64": {
       "app_version": "16.0.7",
       "arch": "amd64",
-      "generated": "2026-11-25T13:52:21Z",
+      "generated": "2026-12-01T16:46:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5640,7 +5668,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -5648,6 +5676,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -5857,6 +5892,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -7110,7 +7152,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -7185,7 +7227,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 72,
         "go": 247,
         "java": 0,
         "node": 0,
@@ -7193,13 +7235,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 328
+        "total": 330
       }
     },
     "16-latest-amd64": {
       "app_version": "16.0.7",
       "arch": "amd64",
-      "generated": "2026-11-25T13:56:14Z",
+      "generated": "2026-12-01T16:51:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7453,35 +7495,42 @@
               "GPLv3+"
             ],
             "name": "bash",
-            "version": "5.3.20"
+            "version": "5.3.20_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1_1,1"
+            "version": "1.2.1_2,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -7489,21 +7538,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1"
+            "version": "2.56.1_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_1"
+            "version": "3.8.1_2"
           },
           {
             "licenses": [
@@ -7524,7 +7573,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -7539,14 +7588,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1,1"
+            "version": "1.11.1_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0"
+            "version": "1.71.0_1"
           },
           {
             "licenses": [
@@ -7560,7 +7609,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -7569,7 +7618,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -7668,36 +7717,43 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
-              "ART10",
-              "GPLv1+"
+              "Artistic-dist",
+              "GPL-1.0-only"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -7705,7 +7761,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [
@@ -8942,7 +8998,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -9017,7 +9073,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 72,
         "go": 248,
         "java": 0,
         "node": 0,
@@ -9025,13 +9081,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 329
+        "total": 331
       }
     },
     "16-pkg-amd64": {
       "app_version": "16.0.7_2",
       "arch": "amd64",
-      "generated": "2026-11-25T13:47:56Z",
+      "generated": "2026-12-01T16:40:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9299,7 +9355,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -9307,6 +9363,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -9523,6 +9586,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -10856,7 +10926,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 71,
+        "freebsd": 73,
         "go": 248,
         "java": 0,
         "node": 0,
@@ -10864,13 +10934,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 330
+        "total": 332
       }
     },
     "16-pkg-latest-amd64": {
       "app_version": "16.0.7_3",
       "arch": "amd64",
-      "generated": "2026-12-01T09:11:40Z",
+      "generated": "2026-12-01T16:41:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12728,7 +12798,7 @@
     "17-amd64": {
       "app_version": "17.0.2",
       "arch": "amd64",
-      "generated": "2026-11-25T13:57:23Z",
+      "generated": "2026-12-01T16:46:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12996,7 +13066,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -13004,6 +13074,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -13213,6 +13290,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -14476,7 +14560,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -14551,7 +14635,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 72,
         "go": 249,
         "java": 0,
         "node": 0,
@@ -14559,13 +14643,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 330
+        "total": 332
       }
     },
     "17-latest-amd64": {
       "app_version": "17.0.2",
       "arch": "amd64",
-      "generated": "2026-11-25T13:53:29Z",
+      "generated": "2026-12-01T16:50:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14819,35 +14903,42 @@
               "GPLv3+"
             ],
             "name": "bash",
-            "version": "5.3.20"
+            "version": "5.3.20_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1_1,1"
+            "version": "1.2.1_2,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -14855,21 +14946,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1"
+            "version": "2.56.1_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_1"
+            "version": "3.8.1_2"
           },
           {
             "licenses": [
@@ -14890,7 +14981,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -14905,14 +14996,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1,1"
+            "version": "1.11.1_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0"
+            "version": "1.71.0_1"
           },
           {
             "licenses": [
@@ -14926,7 +15017,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -14935,7 +15026,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -15034,36 +15125,43 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
-              "ART10",
-              "GPLv1+"
+              "Artistic-dist",
+              "GPL-1.0-only"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -15071,7 +15169,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [
@@ -16318,7 +16416,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.27.4"
           },
           {
             "name": "xorm.io/builder",
@@ -16393,7 +16491,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 72,
         "go": 250,
         "java": 0,
         "node": 0,
@@ -16401,7 +16499,7 @@
         "python": 1,
         "ruby": 0,
         "rust": 10,
-        "total": 331
+        "total": 333
       }
     }
   }
