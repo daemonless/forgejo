@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T16:52:28Z",
+  "generated": "2026-12-03T09:50:05Z",
   "image": "forgejo",
   "tags": {
     "15-amd64": {
@@ -9085,9 +9085,9 @@
       }
     },
     "16-pkg-amd64": {
-      "app_version": "16.0.7_2",
+      "app_version": "16.0.7_3",
       "arch": "amd64",
-      "generated": "2026-12-01T16:40:25Z",
+      "generated": "2026-12-03T09:49:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9152,7 +9152,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -9243,7 +9243,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -9271,7 +9271,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -9299,7 +9299,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -9341,14 +9341,14 @@
               "GPLv3+"
             ],
             "name": "bash",
-            "version": "5.3.20"
+            "version": "5.3.20_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -9362,7 +9362,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
           },
           {
             "licenses": [
@@ -9376,14 +9376,14 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "forgejo16",
-            "version": "16.0.7_2"
+            "version": "16.0.7_3"
           },
           {
             "licenses": [
@@ -9391,21 +9391,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1"
+            "version": "2.56.1_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.6.1_25"
+            "version": "3.6.1_26"
           },
           {
             "licenses": [
@@ -9426,7 +9426,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
@@ -9441,14 +9441,14 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.70.0_1"
           },
           {
             "licenses": [
@@ -9462,7 +9462,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -9471,7 +9471,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -9570,7 +9570,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -9578,7 +9578,7 @@
               "GPLv1+"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
@@ -9599,14 +9599,14 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -9614,7 +9614,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [

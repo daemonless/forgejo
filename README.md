@@ -18,20 +18,31 @@ Forgejo is a self-hosted lightweight software forge
 | **Source** | [https://codeberg.org/forgejo/forgejo](https://codeberg.org/forgejo/forgejo) |
 | **Website** | [https://forgejo.org/](https://forgejo.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `15` / `lts` | Built from latest upstream source release of the v15 branch. | Alternative build. |
-| `15-latest` / `lts-latest` | Built from latest upstream source release of the v15 branch with latest FreeBSD packages. | Most users — recommended. |
-| `15-pkg-latest` / `lts-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `16` | Built from latest upstream source release of the v16 branch. | Alternative build. |
-| `16-latest` | Built from latest upstream source release of the v16 branch with latest FreeBSD packages. | Alternative build. |
-| `16-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `16-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `17` | Built from latest upstream source release of the v17 branch. | Alternative build. |
-| `17-latest` | Built from latest upstream source release of the v17 branch with latest FreeBSD packages. | Alternative build. |
+## First run
+If no configuration file exists when the container starts, it will generate an initial  default
+config file at `/config/custom/conf/app.ini`.
+You can make configuration changes in this file later (e.g. SMTP configuration) and they will be
+preserved across container restarts.
+
+## SSH Setup
+If you modify the port mapping from the default `2222:22` you need to update the 2 environment variables
+described below accordingly.
+
+### `SSH_LISTEN_PORT` env var
+This variable indicates on which port Forgejo's ssh server listens inside the container.
+If your port mapping for ssh is `2222:22`, this variable should be set to `22`.
+This variable is used on every container start to modify the `sshd_config` config file.
+
+### `SSH_PORT` env var
+This variable tells Forgejo on which port the ssh server is reachable from the outside and is
+used when constructing the `ssh` URLs shown in Forgejo's web UI.
+If your port mapping for ssh is `2222:22`, this variable should be set to `2222`.
+This variable is used only during the first container startup to create the initial configuration file for Forgejo.
+If you want to modify the `SSH_PORT` later, you need to change the configuration in the `[server]`
+section of `/config/custom/conf/app.ini`.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -41,7 +52,7 @@ Before deploying, ensure your host environment is ready. See the [Quick Start Gu
 ```yaml
 services:
   forgejo:
-    image: "ghcr.io/daemonless/forgejo:15"
+    image: "ghcr.io/daemonless/forgejo:15-latest"
     container_name: forgejo
     environment:
       - PUID=1000  # User ID for the application process
@@ -109,7 +120,7 @@ volumes:
 ```
 # Makejail
 
-ARG tag=15
+ARG tag=15-latest
 
 OPTION container=boot
 OPTION overwrite=force
@@ -124,6 +135,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Forgejo** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install forgejo
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -133,7 +152,7 @@ Save the files above, then run `appjail-director up`.
 services:
   forgejo:
     name: forgejo
-    image: "ghcr.io/daemonless/forgejo:15"
+    image: "ghcr.io/daemonless/forgejo:15-latest"
     network:
       - mode: host
     environment:
@@ -174,29 +193,18 @@ Open `http://<server>:3000` from another machine (the server's own browser can't
 | `3000` | TCP | Web UI |
 | `22` | TCP | SSH port |
 
-## First run
-If no configuration file exists when the container starts, it will generate an initial  default
-config file at `/config/custom/conf/app.ini`.
-You can make configuration changes in this file later (e.g. SMTP configuration) and they will be
-preserved across container restarts.
-
-## SSH Setup
-If you modify the port mapping from the default `2222:22` you need to update the 2 environment variables
-described below accordingly.
-
-### `SSH_LISTEN_PORT` env var
-This variable indicates on which port Forgejo's ssh server listens inside the container.
-If your port mapping for ssh is `2222:22`, this variable should be set to `22`.
-This variable is used on every container start to modify the `sshd_config` config file.
-
-### `SSH_PORT` env var
-This variable tells Forgejo on which port the ssh server is reachable from the outside and is
-used when constructing the `ssh` URLs shown in Forgejo's web UI.
-If your port mapping for ssh is `2222:22`, this variable should be set to `2222`.
-This variable is used only during the first container startup to create the initial configuration file for Forgejo.
-If you want to modify the `SSH_PORT` later, you need to change the configuration in the `[server]`
-section of `/config/custom/conf/app.ini`.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `15` / `lts` | Built from latest upstream source release of the v15 branch. | Alternative build. |
+| `15-latest` / `lts-latest` | Built from latest upstream source release of the v15 branch with latest FreeBSD packages. | Most users — recommended. |
+| `15-pkg-latest` / `lts-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `16` | Built from latest upstream source release of the v16 branch. | Alternative build. |
+| `16-latest` | Built from latest upstream source release of the v16 branch with latest FreeBSD packages. | Alternative build. |
+| `16-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `16-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `17` | Built from latest upstream source release of the v17 branch. | Alternative build. |
+| `17-latest` | Built from latest upstream source release of the v17 branch with latest FreeBSD packages. | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
