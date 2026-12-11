@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T23:21:33Z",
+  "generated": "2026-12-11T07:28:28Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
-      "app_version": "15.0.12",
+      "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:27Z",
+      "generated": "2026-12-11T07:16:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -572,7 +572,7 @@
           {
             "name": "code.forgejo.org/forgejo/runner/v12",
             "purl": "",
-            "version": "v12.10.2"
+            "version": "v12.13.3"
           },
           {
             "name": "code.forgejo.org/forgejo/ssh",
@@ -617,7 +617,7 @@
           {
             "name": "connectrpc.com/connect",
             "purl": "",
-            "version": "v1.19.2"
+            "version": "v1.20.0"
           },
           {
             "name": "filippo.io/edwards25519",
@@ -1632,7 +1632,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.59.0"
           },
           {
             "name": "golang.org/x/image",
@@ -1642,7 +1642,7 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/net",
@@ -1657,17 +1657,17 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
@@ -1687,7 +1687,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "mvdan.cc/xurls/v2",
@@ -1794,9 +1794,9 @@
       }
     },
     "15-latest-aarch64": {
-      "app_version": "15.0.12",
+      "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:31Z",
+      "generated": "2026-12-11T07:16:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2265,7 +2265,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -2363,7 +2363,7 @@
           {
             "name": "code.forgejo.org/forgejo/runner/v12",
             "purl": "",
-            "version": "v12.10.2"
+            "version": "v12.13.3"
           },
           {
             "name": "code.forgejo.org/forgejo/ssh",
@@ -2408,7 +2408,7 @@
           {
             "name": "connectrpc.com/connect",
             "purl": "",
-            "version": "v1.19.2"
+            "version": "v1.20.0"
           },
           {
             "name": "filippo.io/edwards25519",
@@ -3428,7 +3428,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.59.0"
           },
           {
             "name": "golang.org/x/image",
@@ -3438,7 +3438,7 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/net",
@@ -3453,17 +3453,17 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
@@ -3483,7 +3483,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "mvdan.cc/xurls/v2",
@@ -3592,7 +3592,7 @@
     "15-pkg-latest-aarch64": {
       "app_version": "15.0.12_1",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:35Z",
+      "generated": "2026-12-11T07:16:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4068,7 +4068,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -5400,7 +5400,7 @@
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:40Z",
+      "generated": "2026-12-11T07:16:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7241,7 +7241,7 @@
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:44Z",
+      "generated": "2026-12-11T07:16:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7710,7 +7710,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -9087,7 +9087,7 @@
     "16-pkg-aarch64": {
       "app_version": "16.0.7_3",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:48Z",
+      "generated": "2026-12-11T07:16:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -10940,7 +10940,7 @@
     "16-pkg-latest-aarch64": {
       "app_version": "16.0.7_3",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:52Z",
+      "generated": "2026-12-11T07:16:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -11416,7 +11416,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -12796,9 +12796,9 @@
       }
     },
     "17-aarch64": {
-      "app_version": "17.0.2",
+      "app_version": "17.0.3",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:11:56Z",
+      "generated": "2026-12-11T07:16:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -13360,7 +13360,7 @@
           {
             "name": "code.forgejo.org/forgejo/runner/v13",
             "purl": "",
-            "version": "v13.2.0"
+            "version": "v13.3.0"
           },
           {
             "name": "code.forgejo.org/forgejo/ssh",
@@ -14475,7 +14475,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/image",
@@ -14485,12 +14485,12 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.63.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -14500,32 +14500,32 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
             "purl": "",
-            "version": "v0.15.0"
+            "version": "v0.16.0"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
             "purl": "",
-            "version": "v0.0.0-20260526163538-3dc84a4a5aaa"
+            "version": "v0.0.0-20260706201446-f0a921348800"
           },
           {
             "name": "google.golang.org/grpc",
             "purl": "",
-            "version": "v1.83.2"
+            "version": "v1.84.0"
           },
           {
             "name": "google.golang.org/protobuf",
@@ -14540,7 +14540,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "mvdan.cc/xurls/v2",
@@ -14647,9 +14647,9 @@
       }
     },
     "17-latest-aarch64": {
-      "app_version": "17.0.2",
+      "app_version": "17.0.3",
       "arch": "aarch64",
-      "generated": "2026-12-06T23:12:00Z",
+      "generated": "2026-12-11T07:17:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -15118,7 +15118,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -15211,7 +15211,7 @@
           {
             "name": "code.forgejo.org/forgejo/runner/v13",
             "purl": "",
-            "version": "v13.2.0"
+            "version": "v13.3.0"
           },
           {
             "name": "code.forgejo.org/forgejo/ssh",
@@ -16331,7 +16331,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/image",
@@ -16341,12 +16341,12 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.63.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -16356,32 +16356,32 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
             "purl": "",
-            "version": "v0.15.0"
+            "version": "v0.16.0"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
             "purl": "",
-            "version": "v0.0.0-20260526163538-3dc84a4a5aaa"
+            "version": "v0.0.0-20260706201446-f0a921348800"
           },
           {
             "name": "google.golang.org/grpc",
             "purl": "",
-            "version": "v1.83.2"
+            "version": "v1.84.0"
           },
           {
             "name": "google.golang.org/protobuf",
@@ -16396,7 +16396,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "mvdan.cc/xurls/v2",
