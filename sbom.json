@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T06:18:56Z",
+  "generated": "2026-12-11T17:25:59Z",
   "image": "forgejo",
   "tags": {
     "15-amd64": {
@@ -9085,9 +9085,9 @@
       }
     },
     "16-pkg-amd64": {
-      "app_version": "16.0.7_3",
+      "app_version": "16.0.7_4",
       "arch": "amd64",
-      "generated": "2026-12-11T06:06:00Z",
+      "generated": "2026-12-11T17:25:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9383,7 +9383,7 @@
               "GPLv3+"
             ],
             "name": "forgejo16",
-            "version": "16.0.7_3"
+            "version": "16.0.7_4"
           },
           {
             "licenses": [
@@ -9405,7 +9405,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.6.1_26"
+            "version": "3.6.1_27"
           },
           {
             "licenses": [
@@ -10851,7 +10851,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "xorm.io/builder",
