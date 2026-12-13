@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:25:59Z",
+  "generated": "2026-12-13T22:50:38Z",
   "image": "forgejo",
   "tags": {
     "15-amd64": {
@@ -3590,9 +3590,9 @@
       }
     },
     "15-pkg-latest-amd64": {
-      "app_version": "15.0.12_1",
+      "app_version": "15.0.12_2",
       "arch": "amd64",
-      "generated": "2026-12-11T06:06:22Z",
+      "generated": "2026-12-13T22:49:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3888,7 +3888,7 @@
               "GPLv3+"
             ],
             "name": "forgejo15",
-            "version": "15.0.12_1"
+            "version": "15.0.12_2"
           },
           {
             "licenses": [
@@ -3910,7 +3910,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -4119,7 +4119,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.6.0"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -5311,7 +5311,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -10938,9 +10938,9 @@
       }
     },
     "16-pkg-latest-amd64": {
-      "app_version": "16.0.7_3",
+      "app_version": "16.0.7_4",
       "arch": "amd64",
-      "generated": "2026-12-11T06:06:56Z",
+      "generated": "2026-12-13T22:48:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -11236,7 +11236,7 @@
               "GPLv3+"
             ],
             "name": "forgejo16",
-            "version": "16.0.7_3"
+            "version": "16.0.7_4"
           },
           {
             "licenses": [
@@ -11258,7 +11258,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -11467,7 +11467,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.6.0"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -12709,7 +12709,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
