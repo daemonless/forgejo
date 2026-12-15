@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T22:50:38Z",
+  "generated": "2026-12-15T15:14:29Z",
   "image": "forgejo",
   "tags": {
     "15-amd64": {
@@ -3590,9 +3590,9 @@
       }
     },
     "15-pkg-latest-amd64": {
-      "app_version": "15.0.12_2",
+      "app_version": "15.0.13",
       "arch": "amd64",
-      "generated": "2026-12-13T22:49:41Z",
+      "generated": "2026-12-15T15:13:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3867,7 +3867,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -3888,7 +3888,7 @@
               "GPLv3+"
             ],
             "name": "forgejo15",
-            "version": "15.0.12_2"
+            "version": "15.0.13"
           },
           {
             "licenses": [
@@ -4166,7 +4166,7 @@
           {
             "name": "code.forgejo.org/forgejo/runner/v12",
             "purl": "",
-            "version": "v12.10.2"
+            "version": "v12.13.3"
           },
           {
             "name": "code.forgejo.org/forgejo/ssh",
@@ -4211,7 +4211,7 @@
           {
             "name": "connectrpc.com/connect",
             "purl": "",
-            "version": "v1.19.2"
+            "version": "v1.20.0"
           },
           {
             "name": "filippo.io/edwards25519",
@@ -4221,7 +4221,7 @@
           {
             "name": "forgejo.org",
             "purl": "",
-            "version": "15.0.12"
+            "version": "15.0.13"
           },
           {
             "name": "github.com/42wim/httpsig",
@@ -5246,7 +5246,7 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/net",
@@ -5291,7 +5291,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "mvdan.cc/xurls/v2",
