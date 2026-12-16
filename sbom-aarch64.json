@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T01:25:27Z",
+  "generated": "2026-12-16T11:55:18Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
       "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:11:33Z",
+      "generated": "2026-12-16T11:42:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -316,7 +316,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.6.1_26"
+            "version": "3.6.1_27"
           },
           {
             "licenses": [
@@ -459,7 +459,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -1707,7 +1707,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -1796,7 +1796,7 @@
     "15-latest-aarch64": {
       "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:11:38Z",
+      "generated": "2026-12-16T11:42:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3592,7 +3592,7 @@
     "15-pkg-latest-aarch64": {
       "app_version": "15.0.12_1",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:11:43Z",
+      "generated": "2026-12-16T11:42:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5400,7 +5400,7 @@
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:11:49Z",
+      "generated": "2026-12-16T11:42:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5711,7 +5711,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.6.1_26"
+            "version": "3.6.1_27"
           },
           {
             "licenses": [
@@ -5854,7 +5854,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -7152,7 +7152,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -7241,7 +7241,7 @@
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:11:54Z",
+      "generated": "2026-12-16T11:42:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9085,9 +9085,9 @@
       }
     },
     "16-pkg-aarch64": {
-      "app_version": "16.0.7_3",
+      "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:11:58Z",
+      "generated": "2026-12-16T11:42:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9383,7 +9383,7 @@
               "GPLv3+"
             ],
             "name": "forgejo16",
-            "version": "16.0.7_3"
+            "version": "16.0.7_4"
           },
           {
             "licenses": [
@@ -9405,7 +9405,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.6.1_26"
+            "version": "3.6.1_27"
           },
           {
             "licenses": [
@@ -9548,7 +9548,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -10851,7 +10851,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "xorm.io/builder",
@@ -10940,7 +10940,7 @@
     "16-pkg-latest-aarch64": {
       "app_version": "16.0.7_3",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:12:04Z",
+      "generated": "2026-12-16T11:42:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12798,7 +12798,7 @@
     "17-aarch64": {
       "app_version": "17.0.3",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:12:09Z",
+      "generated": "2026-12-16T11:42:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -13109,7 +13109,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.6.1_26"
+            "version": "3.6.1_27"
           },
           {
             "licenses": [
@@ -13252,7 +13252,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -14560,7 +14560,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -14649,7 +14649,7 @@
     "17-latest-aarch64": {
       "app_version": "17.0.3",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:12:14Z",
+      "generated": "2026-12-16T11:42:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
