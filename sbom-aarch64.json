@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T11:55:18Z",
+  "generated": "2026-12-18T14:14:34Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
-      "app_version": "15.0.13",
+      "app_version": "15.0.14",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:18Z",
+      "generated": "2026-12-18T14:00:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -972,7 +972,7 @@
           {
             "name": "github.com/go-chi/chi/v5",
             "purl": "",
-            "version": "v5.3.2"
+            "version": "v5.5.0"
           },
           {
             "name": "github.com/go-chi/cors",
@@ -1632,7 +1632,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/image",
@@ -1647,7 +1647,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.64.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -1794,9 +1794,9 @@
       }
     },
     "15-latest-aarch64": {
-      "app_version": "15.0.13",
+      "app_version": "15.0.14",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:22Z",
+      "generated": "2026-12-18T14:00:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2763,7 +2763,7 @@
           {
             "name": "github.com/go-chi/chi/v5",
             "purl": "",
-            "version": "v5.3.2"
+            "version": "v5.5.0"
           },
           {
             "name": "github.com/go-chi/cors",
@@ -3428,7 +3428,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/image",
@@ -3443,7 +3443,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.64.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -3592,7 +3592,7 @@
     "15-pkg-latest-aarch64": {
       "app_version": "15.0.12_1",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:27Z",
+      "generated": "2026-12-18T14:00:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5400,7 +5400,7 @@
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:32Z",
+      "generated": "2026-12-18T14:01:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5668,7 +5668,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -7241,7 +7241,7 @@
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:38Z",
+      "generated": "2026-12-18T14:01:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9087,7 +9087,7 @@
     "16-pkg-aarch64": {
       "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:44Z",
+      "generated": "2026-12-18T14:01:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9355,7 +9355,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -10940,7 +10940,7 @@
     "16-pkg-latest-aarch64": {
       "app_version": "16.0.7_3",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:49Z",
+      "generated": "2026-12-18T14:01:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12796,9 +12796,9 @@
       }
     },
     "17-aarch64": {
-      "app_version": "17.0.3",
+      "app_version": "17.0.4",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:53Z",
+      "generated": "2026-12-18T14:01:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -13066,7 +13066,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -13780,7 +13780,7 @@
           {
             "name": "github.com/go-chi/chi/v5",
             "purl": "",
-            "version": "v5.3.2"
+            "version": "v5.5.0"
           },
           {
             "name": "github.com/go-chi/cors",
@@ -14490,7 +14490,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.64.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -14647,9 +14647,9 @@
       }
     },
     "17-latest-aarch64": {
-      "app_version": "17.0.3",
+      "app_version": "17.0.4",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:42:59Z",
+      "generated": "2026-12-18T14:01:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -15631,7 +15631,7 @@
           {
             "name": "github.com/go-chi/chi/v5",
             "purl": "",
-            "version": "v5.3.2"
+            "version": "v5.5.0"
           },
           {
             "name": "github.com/go-chi/cors",
@@ -16346,7 +16346,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.64.0"
           },
           {
             "name": "golang.org/x/oauth2",
