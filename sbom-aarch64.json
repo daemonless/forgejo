@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T14:14:34Z",
+  "generated": "2026-12-19T10:26:18Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
       "app_version": "15.0.14",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:00:45Z",
+      "generated": "2026-12-19T10:12:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1796,7 +1796,7 @@
     "15-latest-aarch64": {
       "app_version": "15.0.14",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:00:50Z",
+      "generated": "2026-12-19T10:12:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2071,7 +2071,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -2107,7 +2107,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -2173,7 +2173,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -2250,7 +2250,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -2316,7 +2316,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -3503,7 +3503,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -3590,9 +3590,9 @@
       }
     },
     "15-pkg-latest-aarch64": {
-      "app_version": "15.0.12_1",
+      "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:00:55Z",
+      "generated": "2026-12-19T10:13:06Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3867,7 +3867,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -3888,7 +3888,7 @@
               "GPLv3+"
             ],
             "name": "forgejo15",
-            "version": "15.0.12_1"
+            "version": "15.0.13"
           },
           {
             "licenses": [
@@ -3910,7 +3910,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -3976,7 +3976,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -4053,7 +4053,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -4119,7 +4119,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -4166,7 +4166,7 @@
           {
             "name": "code.forgejo.org/forgejo/runner/v12",
             "purl": "",
-            "version": "v12.10.2"
+            "version": "v12.13.3"
           },
           {
             "name": "code.forgejo.org/forgejo/ssh",
@@ -4211,7 +4211,7 @@
           {
             "name": "connectrpc.com/connect",
             "purl": "",
-            "version": "v1.19.2"
+            "version": "v1.20.0"
           },
           {
             "name": "filippo.io/edwards25519",
@@ -4221,7 +4221,7 @@
           {
             "name": "forgejo.org",
             "purl": "",
-            "version": "15.0.12"
+            "version": "15.0.13"
           },
           {
             "name": "github.com/42wim/httpsig",
@@ -5246,7 +5246,7 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/net",
@@ -5291,7 +5291,7 @@
           {
             "name": "gopkg.in/ini.v1",
             "purl": "",
-            "version": "v1.67.3"
+            "version": "v1.68.0"
           },
           {
             "name": "mvdan.cc/xurls/v2",
@@ -5311,7 +5311,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -5400,7 +5400,7 @@
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:01:00Z",
+      "generated": "2026-12-19T10:13:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7241,7 +7241,7 @@
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:01:05Z",
+      "generated": "2026-12-19T10:13:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7516,7 +7516,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -7552,7 +7552,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -7618,7 +7618,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -7695,7 +7695,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -7761,7 +7761,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -8998,7 +8998,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -9087,7 +9087,7 @@
     "16-pkg-aarch64": {
       "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:01:10Z",
+      "generated": "2026-12-19T10:13:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -10938,9 +10938,9 @@
       }
     },
     "16-pkg-latest-aarch64": {
-      "app_version": "16.0.7_3",
+      "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:01:15Z",
+      "generated": "2026-12-19T10:13:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -11215,7 +11215,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -11236,7 +11236,7 @@
               "GPLv3+"
             ],
             "name": "forgejo16",
-            "version": "16.0.7_3"
+            "version": "16.0.7_4"
           },
           {
             "licenses": [
@@ -11258,7 +11258,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -11324,7 +11324,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -11401,7 +11401,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -11467,7 +11467,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -12709,7 +12709,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
@@ -12798,7 +12798,7 @@
     "17-aarch64": {
       "app_version": "17.0.4",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:01:20Z",
+      "generated": "2026-12-19T10:13:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14649,7 +14649,7 @@
     "17-latest-aarch64": {
       "app_version": "17.0.4",
       "arch": "aarch64",
-      "generated": "2026-12-18T14:01:25Z",
+      "generated": "2026-12-19T10:13:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14924,7 +14924,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -14960,7 +14960,7 @@
               "MIT"
             ],
             "name": "git-lfs",
-            "version": "3.8.1_2"
+            "version": "3.8.1_3"
           },
           {
             "licenses": [
@@ -15026,7 +15026,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -15103,7 +15103,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -15169,7 +15169,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -16416,7 +16416,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
