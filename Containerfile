@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 
 ARG UPSTREAM_URL="https://codeberg.org/api/v1/repos/forgejo/forgejo/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
