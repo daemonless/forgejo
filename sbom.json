@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T12:40:51Z",
+  "generated": "2026-12-24T13:30:43Z",
   "image": "forgejo",
   "tags": {
     "15-amd64": {
-      "app_version": "15.0.14",
+      "app_version": "15.0.15",
       "arch": "amd64",
-      "generated": "2026-12-18T12:34:24Z",
+      "generated": "2026-12-24T13:29:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1794,9 +1794,9 @@
       }
     },
     "15-latest-amd64": {
-      "app_version": "15.0.14",
+      "app_version": "15.0.15",
       "arch": "amd64",
-      "generated": "2026-12-18T12:35:17Z",
+      "generated": "2026-12-24T13:19:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2100,7 +2100,7 @@
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -2199,6 +2199,21 @@
           },
           {
             "licenses": [
+              "ART20"
+            ],
+            "name": "p5-CGI",
+            "version": "5.02"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Clone",
+            "version": "0.53"
+          },
+          {
+            "licenses": [
               "ART10",
               "GPLv1+"
             ],
@@ -2218,8 +2233,56 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-Encode-Locale",
+            "version": "1.05"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-Error",
-            "version": "0.17031"
+            "version": "0.17032"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Parser",
+            "version": "3.87"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Tagset",
+            "version": "3.24"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Date",
+            "version": "6.08"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Message",
+            "version": "7.04"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-IO-HTML",
+            "version": "1.004"
           },
           {
             "licenses": [
@@ -2228,6 +2291,14 @@
             ],
             "name": "p5-IO-Socket-SSL",
             "version": "2.099"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-LWP-MediaTypes",
+            "version": "6.05"
           },
           {
             "licenses": [
@@ -2244,6 +2315,14 @@
             ],
             "name": "p5-MIME-Base64",
             "version": "3.16"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Mail-Tools",
+            "version": "2.22"
           },
           {
             "licenses": [
@@ -2264,6 +2343,14 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-TimeDate",
+            "version": "2.40,1"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-URI",
             "version": "5.40"
           },
@@ -2272,7 +2359,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -3522,77 +3609,26 @@
           }
         ],
         "ruby": [],
-        "rust": [
-          {
-            "name": "autocfg",
-            "purl": "",
-            "version": "1.4.0"
-          },
-          {
-            "name": "cc",
-            "purl": "",
-            "version": "1.1.15"
-          },
-          {
-            "name": "libc",
-            "purl": "",
-            "version": "0.2.158"
-          },
-          {
-            "name": "libgit",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libgit-sys",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libz-sys",
-            "purl": "",
-            "version": "1.1.20"
-          },
-          {
-            "name": "make-cmd",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "pkg-config",
-            "purl": "",
-            "version": "0.3.30"
-          },
-          {
-            "name": "shlex",
-            "purl": "",
-            "version": "1.3.0"
-          },
-          {
-            "name": "vcpkg",
-            "purl": "",
-            "version": "0.2.15"
-          }
-        ]
+        "rust": []
       },
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 72,
+        "freebsd": 83,
         "go": 238,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 1,
         "ruby": 0,
-        "rust": 10,
-        "total": 321
+        "rust": 0,
+        "total": 322
       }
     },
     "15-pkg-latest-amd64": {
       "app_version": "15.0.13",
       "arch": "amd64",
-      "generated": "2026-12-18T12:27:48Z",
+      "generated": "2026-12-24T13:11:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3903,7 +3939,7 @@
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -4002,6 +4038,21 @@
           },
           {
             "licenses": [
+              "ART20"
+            ],
+            "name": "p5-CGI",
+            "version": "5.02"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Clone",
+            "version": "0.53"
+          },
+          {
+            "licenses": [
               "ART10",
               "GPLv1+"
             ],
@@ -4021,8 +4072,56 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-Encode-Locale",
+            "version": "1.05"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-Error",
-            "version": "0.17031"
+            "version": "0.17032"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Parser",
+            "version": "3.87"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Tagset",
+            "version": "3.24"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Date",
+            "version": "6.08"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Message",
+            "version": "7.04"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-IO-HTML",
+            "version": "1.004"
           },
           {
             "licenses": [
@@ -4031,6 +4130,14 @@
             ],
             "name": "p5-IO-Socket-SSL",
             "version": "2.099"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-LWP-MediaTypes",
+            "version": "6.05"
           },
           {
             "licenses": [
@@ -4047,6 +4154,14 @@
             ],
             "name": "p5-MIME-Base64",
             "version": "3.16"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Mail-Tools",
+            "version": "2.22"
           },
           {
             "licenses": [
@@ -4067,6 +4182,14 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-TimeDate",
+            "version": "2.40,1"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-URI",
             "version": "5.40"
           },
@@ -4075,7 +4198,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -5330,77 +5453,26 @@
           }
         ],
         "ruby": [],
-        "rust": [
-          {
-            "name": "autocfg",
-            "purl": "",
-            "version": "1.4.0"
-          },
-          {
-            "name": "cc",
-            "purl": "",
-            "version": "1.1.15"
-          },
-          {
-            "name": "libc",
-            "purl": "",
-            "version": "0.2.158"
-          },
-          {
-            "name": "libgit",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libgit-sys",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libz-sys",
-            "purl": "",
-            "version": "1.1.20"
-          },
-          {
-            "name": "make-cmd",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "pkg-config",
-            "purl": "",
-            "version": "0.3.30"
-          },
-          {
-            "name": "shlex",
-            "purl": "",
-            "version": "1.3.0"
-          },
-          {
-            "name": "vcpkg",
-            "purl": "",
-            "version": "0.2.15"
-          }
-        ]
+        "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 73,
+        "freebsd": 84,
         "go": 239,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 1,
         "ruby": 0,
-        "rust": 10,
-        "total": 323
+        "rust": 0,
+        "total": 324
       }
     },
     "16-amd64": {
       "app_version": "16.0.7",
       "arch": "amd64",
-      "generated": "2026-12-18T12:36:38Z",
+      "generated": "2026-12-24T13:22:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7241,7 +7313,7 @@
     "16-latest-amd64": {
       "app_version": "16.0.7",
       "arch": "amd64",
-      "generated": "2026-12-18T12:39:50Z",
+      "generated": "2026-12-24T13:21:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7545,7 +7617,7 @@
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -7644,6 +7716,21 @@
           },
           {
             "licenses": [
+              "ART20"
+            ],
+            "name": "p5-CGI",
+            "version": "5.02"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Clone",
+            "version": "0.53"
+          },
+          {
+            "licenses": [
               "ART10",
               "GPLv1+"
             ],
@@ -7663,8 +7750,56 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-Encode-Locale",
+            "version": "1.05"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-Error",
-            "version": "0.17031"
+            "version": "0.17032"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Parser",
+            "version": "3.87"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Tagset",
+            "version": "3.24"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Date",
+            "version": "6.08"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Message",
+            "version": "7.04"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-IO-HTML",
+            "version": "1.004"
           },
           {
             "licenses": [
@@ -7673,6 +7808,14 @@
             ],
             "name": "p5-IO-Socket-SSL",
             "version": "2.099"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-LWP-MediaTypes",
+            "version": "6.05"
           },
           {
             "licenses": [
@@ -7689,6 +7832,14 @@
             ],
             "name": "p5-MIME-Base64",
             "version": "3.16"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Mail-Tools",
+            "version": "2.22"
           },
           {
             "licenses": [
@@ -7709,6 +7860,14 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-TimeDate",
+            "version": "2.40,1"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-URI",
             "version": "5.40"
           },
@@ -7717,7 +7876,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -9017,77 +9176,26 @@
           }
         ],
         "ruby": [],
-        "rust": [
-          {
-            "name": "autocfg",
-            "purl": "",
-            "version": "1.4.0"
-          },
-          {
-            "name": "cc",
-            "purl": "",
-            "version": "1.1.15"
-          },
-          {
-            "name": "libc",
-            "purl": "",
-            "version": "0.2.158"
-          },
-          {
-            "name": "libgit",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libgit-sys",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libz-sys",
-            "purl": "",
-            "version": "1.1.20"
-          },
-          {
-            "name": "make-cmd",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "pkg-config",
-            "purl": "",
-            "version": "0.3.30"
-          },
-          {
-            "name": "shlex",
-            "purl": "",
-            "version": "1.3.0"
-          },
-          {
-            "name": "vcpkg",
-            "purl": "",
-            "version": "0.2.15"
-          }
-        ]
+        "rust": []
       },
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 72,
+        "freebsd": 83,
         "go": 248,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 1,
         "ruby": 0,
-        "rust": 10,
-        "total": 331
+        "rust": 0,
+        "total": 332
       }
     },
     "16-pkg-amd64": {
       "app_version": "16.0.7_4",
       "arch": "amd64",
-      "generated": "2026-12-18T12:28:28Z",
+      "generated": "2026-12-24T13:12:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -10940,7 +11048,7 @@
     "16-pkg-latest-amd64": {
       "app_version": "16.0.7_4",
       "arch": "amd64",
-      "generated": "2026-12-18T12:28:30Z",
+      "generated": "2026-12-24T13:12:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -11251,7 +11359,7 @@
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -11350,6 +11458,21 @@
           },
           {
             "licenses": [
+              "ART20"
+            ],
+            "name": "p5-CGI",
+            "version": "5.02"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Clone",
+            "version": "0.53"
+          },
+          {
+            "licenses": [
               "ART10",
               "GPLv1+"
             ],
@@ -11369,8 +11492,56 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-Encode-Locale",
+            "version": "1.05"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-Error",
-            "version": "0.17031"
+            "version": "0.17032"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Parser",
+            "version": "3.87"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Tagset",
+            "version": "3.24"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Date",
+            "version": "6.08"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Message",
+            "version": "7.04"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-IO-HTML",
+            "version": "1.004"
           },
           {
             "licenses": [
@@ -11379,6 +11550,14 @@
             ],
             "name": "p5-IO-Socket-SSL",
             "version": "2.099"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-LWP-MediaTypes",
+            "version": "6.05"
           },
           {
             "licenses": [
@@ -11395,6 +11574,14 @@
             ],
             "name": "p5-MIME-Base64",
             "version": "3.16"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Mail-Tools",
+            "version": "2.22"
           },
           {
             "licenses": [
@@ -11415,6 +11602,14 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-TimeDate",
+            "version": "2.40,1"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-URI",
             "version": "5.40"
           },
@@ -11423,7 +11618,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -12728,77 +12923,26 @@
           }
         ],
         "ruby": [],
-        "rust": [
-          {
-            "name": "autocfg",
-            "purl": "",
-            "version": "1.4.0"
-          },
-          {
-            "name": "cc",
-            "purl": "",
-            "version": "1.1.15"
-          },
-          {
-            "name": "libc",
-            "purl": "",
-            "version": "0.2.158"
-          },
-          {
-            "name": "libgit",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libgit-sys",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libz-sys",
-            "purl": "",
-            "version": "1.1.20"
-          },
-          {
-            "name": "make-cmd",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "pkg-config",
-            "purl": "",
-            "version": "0.3.30"
-          },
-          {
-            "name": "shlex",
-            "purl": "",
-            "version": "1.3.0"
-          },
-          {
-            "name": "vcpkg",
-            "purl": "",
-            "version": "0.2.15"
-          }
-        ]
+        "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 73,
+        "freebsd": 84,
         "go": 249,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 1,
         "ruby": 0,
-        "rust": 10,
-        "total": 333
+        "rust": 0,
+        "total": 334
       }
     },
     "17-amd64": {
-      "app_version": "17.0.4",
+      "app_version": "17.0.5",
       "arch": "amd64",
-      "generated": "2026-12-18T12:39:20Z",
+      "generated": "2026-12-24T13:17:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14647,9 +14791,9 @@
       }
     },
     "17-latest-amd64": {
-      "app_version": "17.0.4",
+      "app_version": "17.0.5",
       "arch": "amd64",
-      "generated": "2026-12-18T12:39:42Z",
+      "generated": "2026-12-24T13:19:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14953,7 +15097,7 @@
               "GPLv2"
             ],
             "name": "git",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -15052,6 +15196,21 @@
           },
           {
             "licenses": [
+              "ART20"
+            ],
+            "name": "p5-CGI",
+            "version": "5.02"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Clone",
+            "version": "0.53"
+          },
+          {
+            "licenses": [
               "ART10",
               "GPLv1+"
             ],
@@ -15071,8 +15230,56 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-Encode-Locale",
+            "version": "1.05"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-Error",
-            "version": "0.17031"
+            "version": "0.17032"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Parser",
+            "version": "3.87"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTML-Tagset",
+            "version": "3.24"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Date",
+            "version": "6.08"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-HTTP-Message",
+            "version": "7.04"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-IO-HTML",
+            "version": "1.004"
           },
           {
             "licenses": [
@@ -15081,6 +15288,14 @@
             ],
             "name": "p5-IO-Socket-SSL",
             "version": "2.099"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-LWP-MediaTypes",
+            "version": "6.05"
           },
           {
             "licenses": [
@@ -15097,6 +15312,14 @@
             ],
             "name": "p5-MIME-Base64",
             "version": "3.16"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
+            "name": "p5-Mail-Tools",
+            "version": "2.22"
           },
           {
             "licenses": [
@@ -15117,6 +15340,14 @@
               "ART10",
               "GPLv1+"
             ],
+            "name": "p5-TimeDate",
+            "version": "2.40,1"
+          },
+          {
+            "licenses": [
+              "ART10",
+              "GPLv1+"
+            ],
             "name": "p5-URI",
             "version": "5.40"
           },
@@ -15125,7 +15356,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -16435,71 +16666,20 @@
           }
         ],
         "ruby": [],
-        "rust": [
-          {
-            "name": "autocfg",
-            "purl": "",
-            "version": "1.4.0"
-          },
-          {
-            "name": "cc",
-            "purl": "",
-            "version": "1.1.15"
-          },
-          {
-            "name": "libc",
-            "purl": "",
-            "version": "0.2.158"
-          },
-          {
-            "name": "libgit",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libgit-sys",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "libz-sys",
-            "purl": "",
-            "version": "1.1.20"
-          },
-          {
-            "name": "make-cmd",
-            "purl": "",
-            "version": "0.1.0"
-          },
-          {
-            "name": "pkg-config",
-            "purl": "",
-            "version": "0.3.30"
-          },
-          {
-            "name": "shlex",
-            "purl": "",
-            "version": "1.3.0"
-          },
-          {
-            "name": "vcpkg",
-            "purl": "",
-            "version": "0.2.15"
-          }
-        ]
+        "rust": []
       },
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 72,
+        "freebsd": 83,
         "go": 250,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 1,
         "ruby": 0,
-        "rust": 10,
-        "total": 333
+        "rust": 0,
+        "total": 334
       }
     }
   }
