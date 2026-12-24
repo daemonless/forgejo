@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T10:26:18Z",
+  "generated": "2026-12-24T15:13:51Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
-      "app_version": "15.0.14",
+      "app_version": "15.0.15",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:12:54Z",
+      "generated": "2026-12-24T15:02:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1794,9 +1794,9 @@
       }
     },
     "15-latest-aarch64": {
-      "app_version": "15.0.14",
+      "app_version": "15.0.15",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:12:59Z",
+      "generated": "2026-12-24T15:02:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3592,7 +3592,7 @@
     "15-pkg-latest-aarch64": {
       "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:06Z",
+      "generated": "2026-12-24T15:02:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5400,7 +5400,7 @@
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:11Z",
+      "generated": "2026-12-24T15:02:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7241,7 +7241,7 @@
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:17Z",
+      "generated": "2026-12-24T15:02:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -9087,7 +9087,7 @@
     "16-pkg-aarch64": {
       "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:23Z",
+      "generated": "2026-12-24T15:02:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -10940,7 +10940,7 @@
     "16-pkg-latest-aarch64": {
       "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:28Z",
+      "generated": "2026-12-24T15:02:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12796,9 +12796,9 @@
       }
     },
     "17-aarch64": {
-      "app_version": "17.0.4",
+      "app_version": "17.0.5",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:33Z",
+      "generated": "2026-12-24T15:02:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14647,9 +14647,9 @@
       }
     },
     "17-latest-aarch64": {
-      "app_version": "17.0.4",
+      "app_version": "17.0.5",
       "arch": "aarch64",
-      "generated": "2026-12-19T10:13:39Z",
+      "generated": "2026-12-24T15:03:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
