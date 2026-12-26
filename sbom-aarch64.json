@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T11:42:51Z",
+  "generated": "2026-12-26T16:22:47Z",
   "image": "forgejo",
   "tags": {
     "15-aarch64": {
       "app_version": "15.0.15",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:32:33Z",
+      "generated": "2026-12-26T16:08:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1711,13 +1711,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -1780,16 +1774,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 319
+        "total": 318
       }
     },
     "15-latest-aarch64": {
       "app_version": "15.0.15",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:32:39Z",
+      "generated": "2026-12-26T16:08:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3500,13 +3494,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -3569,16 +3557,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 320
+        "total": 319
       }
     },
     "15-pkg-latest-aarch64": {
       "app_version": "15.0.13",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:32:47Z",
+      "generated": "2026-12-26T16:09:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5301,13 +5289,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -5370,16 +5352,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 322
+        "total": 321
       }
     },
     "16-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:32:53Z",
+      "generated": "2026-12-26T16:09:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7135,13 +7117,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -7204,16 +7180,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 329
+        "total": 328
       }
     },
     "16-latest-aarch64": {
       "app_version": "16.0.7",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:32:59Z",
+      "generated": "2026-12-26T16:09:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -8974,13 +8950,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -9043,16 +9013,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 330
+        "total": 329
       }
     },
     "16-pkg-aarch64": {
       "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:33:06Z",
+      "generated": "2026-12-26T16:09:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -10820,13 +10790,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -10889,16 +10853,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 331
+        "total": 330
       }
     },
     "16-pkg-latest-aarch64": {
       "app_version": "16.0.7_4",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:33:11Z",
+      "generated": "2026-12-26T16:09:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -12671,13 +12635,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -12740,16 +12698,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 332
+        "total": 331
       }
     },
     "17-aarch64": {
       "app_version": "17.0.5",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:33:17Z",
+      "generated": "2026-12-26T16:09:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14515,13 +14473,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -14584,16 +14536,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 331
+        "total": 330
       }
     },
     "17-latest-aarch64": {
       "app_version": "17.0.5",
       "arch": "aarch64",
-      "generated": "2026-12-26T11:33:22Z",
+      "generated": "2026-12-26T16:09:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -16364,13 +16316,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": [
           {
@@ -16433,10 +16379,10 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 10,
-        "total": 332
+        "total": 331
       }
     }
   }
