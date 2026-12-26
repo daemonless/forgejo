@@ -37,17 +37,13 @@ LABEL org.opencontainers.image.title="Forgejo" \
       io.daemonless.healthcheck-url="${HEALTHCHECK_ENDPOINT}" \
       io.daemonless.packages="${PACKAGES}"
 
-# Update to latest patch level
-RUN pkg update -r FreeBSD-base && \
+# Update to latest patch level and install Forgejo from FreeBSD packages
+RUN pkg-slim enable && \
+    pkg update && \
     pkg upgrade -y -r FreeBSD-base && \
-    pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
-
-# Install Gitea from FreeBSD packages (pkg handles all dependencies)
-RUN pkg update && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Create version info
 RUN FORGEJO_VERSION=$(pkg info "${PKG_NAME}" | sed -n 's/^Version *: *//p') && \
