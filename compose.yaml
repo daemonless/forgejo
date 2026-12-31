@@ -3,7 +3,7 @@ name: forgejo
 x-daemonless:
   title: "Forgejo"
   icon: ":simple-forgejo:"
-  category: "Infrastructure"
+  category: "DevOps"
   description: "Forgejo is a self-hosted lightweight software forge"
   upstream_url: "https://codeberg.org/forgejo/forgejo"
   web_url: "https://forgejo.org/"
