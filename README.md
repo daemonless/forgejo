@@ -199,10 +199,6 @@ Open `http://<server>:3000` from another machine (the server's own browser can't
 | `15` / `lts` | Built from latest upstream source release of the v15 branch. | Alternative build. |
 | `15-latest` / `lts-latest` | Built from latest upstream source release of the v15 branch with latest FreeBSD packages. | Most users — recommended. |
 | `15-pkg-latest` / `lts-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `16` | Built from latest upstream source release of the v16 branch. | Alternative build. |
-| `16-latest` | Built from latest upstream source release of the v16 branch with latest FreeBSD packages. | Alternative build. |
-| `16-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `16-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 | `17` | Built from latest upstream source release of the v17 branch. | Alternative build. |
 | `17-latest` | Built from latest upstream source release of the v17 branch with latest FreeBSD packages. | Alternative build. |
 
